@@ -8,12 +8,12 @@ const contactItems = [
   {
     label: 'Location',
     value: 'Snout Studios Pet Grooming',
-    href: 'https://www.google.com/maps/search/?api=1&query=1640%20W%20Temple%20St%2C%20Los%20Angeles%2C%20CA%2090026',
+    href: 'https://www.google.com/maps/search/?api=1&query=5200%20Wilshire%20Blvd.%2C%20Suite%20R4%2C%20Los%20Angeles%2C%20CA%2090036',
   },
   {
     label: 'Address',
-    value: '1640 W Temple St, Los Angeles, CA 90026',
-    href: 'https://www.google.com/maps/search/?api=1&query=1640%20W%20Temple%20St%2C%20Los%20Angeles%2C%20CA%2090026',
+    value: '5200 Wilshire Blvd., Suite R4, Los Angeles, CA 90036',
+    href: 'https://www.google.com/maps/search/?api=1&query=5200%20Wilshire%20Blvd.%2C%20Suite%20R4%2C%20Los%20Angeles%2C%20CA%2090036',
   },
   {
     label: 'Instagram',
@@ -81,7 +81,7 @@ function Contact() {
             <iframe
               className="map-embed"
               title="Snout Studios Pet Grooming map"
-              src="https://www.google.com/maps?q=1640%20W%20Temple%20St%2C%20Los%20Angeles%2C%20CA%2090026&output=embed"
+              src="https://www.google.com/maps?q=5200%20Wilshire%20Blvd.%2C%20Suite%20R4%2C%20Los%20Angeles%2C%20CA%2090036&output=embed"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
             />
@@ -89,11 +89,11 @@ function Contact() {
               <p>Snout Studios Pet Grooming</p>
               <a
                 className="contact-link"
-                href="https://www.google.com/maps/search/?api=1&query=1640%20W%20Temple%20St%2C%20Los%20Angeles%2C%20CA%2090026"
+                href="https://www.google.com/maps/search/?api=1&query=5200%20Wilshire%20Blvd.%2C%20Suite%20R4%2C%20Los%20Angeles%2C%20CA%2090036"
                 target="_blank"
                 rel="noreferrer"
               >
-                1640 W Temple St, Los Angeles, CA 90026
+                5200 Wilshire Blvd., Suite R4, Los Angeles, CA 90036
               </a>
             </div>
           </div>
