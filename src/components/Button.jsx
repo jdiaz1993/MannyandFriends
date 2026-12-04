@@ -1,7 +1,15 @@
 import { Link } from 'react-router-dom'
 
-function Button({ children, to, variant = 'primary', className = '', ...props }) {
+function Button({ children, to, href, variant = 'primary', className = '', ...props }) {
   const classes = `button button-${variant} ${className}`.trim()
+
+  if (href) {
+    return (
+      <a className={classes} href={href} target="_blank" rel="noreferrer" {...props}>
+        {children}
+      </a>
+    )
+  }
 
   if (to) {
     return (

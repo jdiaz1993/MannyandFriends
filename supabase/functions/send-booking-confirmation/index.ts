@@ -16,7 +16,7 @@ function buildEmailHtml(booking: Record<string, string>, cancellationLink: strin
         <li><strong>Service:</strong> ${booking.service_type}</li>
         <li><strong>Date:</strong> ${booking.appointment_date}</li>
         <li><strong>Time:</strong> ${booking.appointment_time}</li>
-        <li><strong>Location:</strong> Snout Studios Pet Grooming, 5200 Wilshire Blvd., Suite R4, Los Angeles, CA 90036</li>
+        <li><strong>Location:</strong> Woof Gang Bakery & Grooming, Mid-Wilshire, 5200 Wilshire Blvd., Suite R4, Los Angeles, CA 90036</li>
       </ul>
       <p>Manny will contact you if any details are needed.</p>
       <p>

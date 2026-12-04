@@ -7,7 +7,7 @@ const contactItems = [
   { label: 'Email', value: 'manueledvasquez@gmail.com' },
   {
     label: 'Location',
-    value: 'Snout Studios Pet Grooming',
+    value: 'Woof Gang Bakery & Grooming, Mid-Wilshire',
     href: 'https://www.google.com/maps/search/?api=1&query=5200%20Wilshire%20Blvd.%2C%20Suite%20R4%2C%20Los%20Angeles%2C%20CA%2090036',
   },
   {
@@ -20,7 +20,7 @@ const contactItems = [
     value: '@doodlesandfriendsbymanny',
     href: 'https://www.instagram.com/doodlesandfriendsbymanny',
   },
-  { label: 'Appointments', value: 'Grooming visits are hosted at Snout Studios Pet Grooming.' },
+  { label: 'Appointments', value: 'Grooming visits are hosted at Woof Gang Bakery & Grooming in Mid-Wilshire.' },
 ]
 
 function Contact() {
@@ -80,13 +80,13 @@ function Contact() {
           <div className="map-placeholder">
             <iframe
               className="map-embed"
-              title="Snout Studios Pet Grooming map"
+              title="Woof Gang Bakery & Grooming map"
               src="https://www.google.com/maps?q=5200%20Wilshire%20Blvd.%2C%20Suite%20R4%2C%20Los%20Angeles%2C%20CA%2090036&output=embed"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
             />
             <div className="map-details">
-              <p>Snout Studios Pet Grooming</p>
+              <p>Woof Gang Bakery & Grooming, Mid-Wilshire</p>
               <a
                 className="contact-link"
                 href="https://www.google.com/maps/search/?api=1&query=5200%20Wilshire%20Blvd.%2C%20Suite%20R4%2C%20Los%20Angeles%2C%20CA%2090036"

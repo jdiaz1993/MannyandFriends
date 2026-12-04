@@ -7,7 +7,7 @@ function About() {
           <h1>Hi, I'm Manny.</h1>
           <p>
             I am passionate about providing the best grooming experience for your fur
-            babies at Snout Studios Pet Grooming. They are allowed to move freely in our
+            babies at Woof Gang Bakery & Grooming in Mid-Wilshire. They are allowed to move freely in our
             kennel-free facility, which helps prevent separation anxiety. They are also
             allowed to settle down or self-soothe before we get started. I will provide a
             one-on-one experience for your dogs which allows them to bond with me and
